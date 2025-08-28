@@ -1,4 +1,3 @@
-import Form from './components/Form/Form'
 import Shop from './Pages/Shop'
 
 import './App.css'
