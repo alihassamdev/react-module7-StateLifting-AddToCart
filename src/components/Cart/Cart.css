@@ -1,0 +1,179 @@
+.cart-sidebar {
+  position: fixed;
+  top: 0;
+  right: -400px; /* hidden by default */
+  width: 360px;
+  height: 100%;
+  background: #ffffff;
+  box-shadow: -4px 0 16px rgba(0, 0, 0, 0.15);
+  transition: right 0.35s ease-in-out;
+  padding: 20px;
+  z-index: 1000;
+  overflow-y: auto;
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+.cart-sidebar.open {
+  right: 0; /* slides in */
+}
+
+/* Header */
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.cart-header h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #222;
+}
+
+.close-btn {
+  border: none;
+  background: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #666;
+  transition: color 0.2s ease;
+}
+
+.close-btn:hover {
+  color: #e63946;
+}
+
+/* Cart Item */
+
+.cart-item {
+  display: flex;
+  align-items: start;
+  gap: 12px;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* Image */
+.cart-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* Info */
+.cart-info-wrapper {
+  flex: 1;
+}
+.cart-info {
+  flex: 1;
+}
+
+.cart-color {
+  font-size: 0.85rem;
+  color: #777;
+  margin: 0;
+}
+
+.cart-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 2px 0;
+  color: #222;
+}
+
+.cart-price {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #333;
+  margin: 5px 0;
+}
+/* Cart Product listing  */
+.cart-products {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+/* Qty Controls */
+.cart-qty {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.qty-btn {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #ccc;
+  background: #f9f9f9;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.qty-btn:hover {
+  background: #e9e9e9;
+}
+
+.qty {
+  min-width: 20px;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+/* Remove button */
+.remove-btn {
+  border: none;
+  background: none;
+  color: #e63946;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: color 0.2s ease;
+  text-decoration: underline;
+}
+
+.remove-btn:hover {
+  color: #c1121f;
+}
+
+/* Empty state */
+.empty-cart-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 80%;
+}
+.empty {
+  margin-top: 20px;
+  font-style: italic;
+  font-size: 15px;
+  color: #777;
+  text-align: center;
+}
+
+/* Total */
+.cart-total {
+  margin-top: 20px;
+  font-weight: 600;
+  font-size: 18px;
+  text-align: right;
+  color: #111;
+}
+
+/* Modeia  */
+@media (max-width: 600px) {
+  .products {
+    flex-direction: column;
+    width: 100%;
+  }
+}
